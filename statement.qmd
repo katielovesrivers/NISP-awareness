@@ -2,22 +2,21 @@
 title: "Statement of Impact"
 editor: visual
 ---
-::: {style="font-size: 1.5em;"}
-<u>**The citizens of Fort Collins don’t want to join NISP!**</u>\
+::: {style="font-size: 1.25em;"}
+**The citizens of Fort Collins don’t want to join NISP!**\
 :::
+<span style="color: #FF0000;">*NISP threatens the hydrological and ecological integrity of the Cache la Poudre River.*</span> This project will irreversibly change the Cache la Poudre River through town from a living river into a canal, placing additional pressure on a river already impaired by climate change and wildfire.\
 
-This project will irreversibly change the Cache la Poudre River through town from a living river into a canal.\
+<span style="color: #FF0000;">*NISP threatens the natural beauty Fort Collins prides itself on.*</span> NISP's Glade Reservoir will drown the beautiful valley north of Ted’s place with the emplacement of a 300-foot dam. The subsequently re-routed HWY 287 will introduce people to Fort Collins along a hideous piece of new road built next to the massive gravel pits at the Rawhide power plant. The pumping station moving water from the river to Glade reservoir will increase the carbon footprint in this area and generate constant noise.\
 
-Our citizens will pay a share for this project, with rates subject to increase by 15% in January 2027.\
+<span style="color: #FF0000;">*NISP has faced opposition at all levels throughout the process.*</span> Citizens have long opposed this project, fearing environmental repercussions and irreversible change.\
 
-NISP will drown the beautiful valley north of Ted’s place! There will be a 300-foot tall dam for the reservoir. Estimates are that it will take 20 years to fill the reservoir.\
+<span style="color: #FF0000;">*NISP is built on uncertainty.*</span> The project is laden with safety concerns. Scientists note unsuitable bedrock lithology to support a healthy reservoir, possible contamination exposure during the HWY 287 re-route, and inundation of acres of historic wetlands in in the reservoir's footprint.\
 
-The re-routed HWY 287 will introduce people to Fort Collins along a hideous piece of new road built next to the massive gravel pits at the Rawhide power plant.\
+<span style="color: #FF0000;">*NISP is high-cost and high-risk.*</span> Climate change in the Mountain West has exacerbated water scarcity and increasingly disables full acquisition and use of water rights. Filling and maintaining Glade Reservoir is a Herculean task in a semi-arid biome that is only becoming drier. Regardless of its success, citizens will pay a share for this project, with rates subject to increase by 15% in January 2027.\
 
-There will be a pumping station that will pump water to the new Glade reservoir - it will increase the carbon footprint in this area and generate constant noise.\
+<span style="font-weight: bold; font-style: italic;">The City of Fort Collins has kept us in the dark on the sudden move to join NISP. They don’t want to hear or consider your thoughts - this is broadcast loud and clear as you start to learn more about this most recent revival of NISP.</span>
 
-There are safety concerns with the dam as it will be built on unsuitable geology.\
 
-The City of Fort Collins has kept us in the dark on the sudden move to join NISP. They don’t want to hear or consider your thoughts - this is broadcast loud and clear as you start to learn more about this most recent revival of NISP.\
 
-NISP has faced opposition at all levels throughout the process and is built on uncertainty 
+

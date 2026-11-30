@@ -1,5 +1,6 @@
 ---
-title: "About Us"
+title: "We are CREWS!"
 css: styless_homepage.css
 ---
 
+**We are the Community for River Ecosystems and Water Security (CREWS), a group of citizens dedicated to ensuring healthy rivers and municipal transparency.**

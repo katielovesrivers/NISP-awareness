@@ -4,8 +4,8 @@ editor: visual
 css: styles.css
 ---
 
-<i> *Knowledge is power.*</i> We urge you to attend Fort Collins City Council Meetings (<a href="
+<i> Knowledge is power.</i> We urge you to attend Fort Collins City Council Meetings (<a href="
 https://www.fortcollins.gov/Government/City-Council/Council-Meetings">agendas here</a>) and Fort Collins Water Commission meetings (<a href="https://www.fortcollins.gov/Government/Boards-and-Commissions/Water-Commission">agendas here</a>) to stay up-to-date on water happenings in Fort Collins. You can attend these meetings in-person, virtually, or by phone.\
 
-Feel free to <a href="email@email">email us</a> with questions or <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">follow us on Instagram</a>, where we'll provide news and status updates on NISP.
+Feel free to <a href="foco4CREWS@gmail.com">email us</a> with questions or <a href="https://www.instagram.com/crews_foco/%22%3E" target="_blank" rel="noopener noreferrer">follow us on Instagram</a>, where we'll provide news and status updates on NISP.
 

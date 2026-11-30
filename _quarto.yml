@@ -3,7 +3,7 @@ project:
   output-dir: docs
 
 website:
-  title: "Stop NISP!"
+  title: "CREWS"
   navbar:
     left:
       - href: index.qmd
