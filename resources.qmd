@@ -1,0 +1,13 @@
+---
+title: "Resources"
+editor: visual
+css: styless.css
+---
+Want to learn more about the project? --> <a href="https://www.northernwater.org/NISP">NISP's website</a>
+
+Want to see thoughts of other local groups/news outlets? -->  <a href="https://www.savethepoudre.org/our-campaigns/stop-nisp/the-nispglade-project/">Save the Poudre</a>, <a href="https://ncalf.org/tell-fort-collins-city-council-that-we-still-dont-want-nisp/">NCALF</a>, <a href="https://www.coloradoan.com/story/news/local/colorado/2026/10/16/fort-collins-utilities-seeks-to-join-nisp-water-storage-project/92266933007/?gnt-cfr=1&gca-cat=p&gca-ds=timeout">the Coloradoan</a>, <a href="https://coloradosun.com/2026/10/14/fort-collins-ending-halligan-nisp-glade-reservoir/">the Colorado Sun</a>
+
+
+Why do we care about maintaining flow in the Poudre? --> <a href="https://www.sfu.ca/biology/faculty/jwmoore/teaching/Poff_flow_regime_97.pdf">Read about the Natural Flow Regime (Poff et al., 1997)</a>
+
+

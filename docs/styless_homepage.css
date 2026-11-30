@@ -1,0 +1,8 @@
+ body {
+  background-image: url("pics/poudre.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  color:white;
+}

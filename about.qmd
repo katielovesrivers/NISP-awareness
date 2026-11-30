@@ -1,9 +1,9 @@
 ---
-title: "About"
+title: "Timeline of Events"
+editor: visual
+css: styless.css
 ---
 
-About this site
-
-```{r}
-1 + 1
-```
+::: {style="font-size: 2.5em;"}
+*COMING SOON*\
+:::

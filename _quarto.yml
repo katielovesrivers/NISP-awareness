@@ -1,20 +1,30 @@
 project:
   type: website
+  output-dir: docs
 
 website:
-  title: "NISP-awareness"
+  title: "Stop NISP!"
   navbar:
     left:
       - href: index.qmd
-        text: Home
-      - about.qmd
+        text: About Us
+      - href: whatisnisp.qmd
+        text: What is NISP?
+      - href: statement.qmd
+        text: Statement of Impact
+      - href: about.qmd
+        text: Timeline of Events
+      - href: contacts.qmd
+        text: How Can I Help?
+      - href: resources.qmd
+        text: Resources
 
 format:
   html:
     theme:
-      - cosmo
+      - slate
       - brand
-    css: styles.css
+    css: styless.css
     toc: true
 
 
